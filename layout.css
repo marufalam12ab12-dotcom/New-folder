@@ -1,0 +1,33 @@
+.header, .nav, .main, .sidebar, .advertising, .footer{
+    background-color: orange;
+    border: 2px solid gray;
+    padding: 5px;
+}
+.header{
+    grid-area: header;
+}
+.nav{
+    grid-area: nav;
+}
+.main{
+    grid-area: main;
+}
+.sidebar{
+grid-area: sidebar;
+}
+.advertising{
+    grid-area: advertising;
+}
+.footer{
+    grid-area: footer;
+}
+.container{
+    display: grid;
+    gap: 10px;
+    grid-template-areas: 
+    "header header header header"
+    "nav    main   main   sidebar"
+    "nav    main   main   advertising"
+    "footer footer footer footer"
+    ;
+}

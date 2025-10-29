@@ -1,0 +1,37 @@
+img{
+    width: 100%;
+    height: 100%;
+}
+.image-collage{
+    height: 200px;
+    display: flex;
+    gap: 5px;
+    margin-bottom: 5px;
+}
+.row img{
+    height: calc((100% - 5px)/2);
+}
+
+.image-collage> div{
+    flex: 1;
+}
+.collage{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+@media screen and (max-width:576px) {
+        .image-collage{
+            flex-direction: column;
+            height: auto;
+        }
+        .collage{
+            grid-template-columns: 1fr;
+            gap: 5px;
+        }
+}
+@media screen and (min-width:776px) and (max-width:992px){
+        .image-collage{
+            flex-direction: column;
+            height: auto;
+        }
+}
